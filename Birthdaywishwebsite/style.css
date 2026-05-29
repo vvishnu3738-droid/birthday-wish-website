@@ -1,0 +1,131 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  margin: 0;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h1 {
+  font-size: 2.2em;
+  text-shadow: 0 0 10px #ff6f61, 0 0 20px #ff3b2e, 0 0 30px #ff9a9e;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #ff6f61, 0 0 20px #ff3b2e; }
+  to { text-shadow: 0 0 20px #ff9a9e, 0 0 40px #fad0c4; }
+}
+
+/* Animated text */
+.animated-text {
+  animation: textFade 2s ease-in-out infinite alternate;
+}
+@keyframes textFade {
+  from { opacity: 0.5; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1.05); }
+}
+
+/* Pages */
+.page { display: none; min-height: 100vh; padding: 20px; }
+.page.active { display: block; animation: fadeIn 1s ease; }
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Floating hearts */
+.hearts {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}
+.heart {
+  position: absolute;
+  font-size: 24px;
+  animation: float 5s linear infinite;
+}
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* Cat cake */
+#cat-cake {
+  font-size: 2em;
+  animation: pop 1s ease forwards;
+}
+@keyframes pop {
+  0% { transform: scale(0); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+#candle {
+  font-size: 1.5em;
+  margin-top: 10px;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+/* Fireworks */
+#fireworks {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.firework {
+  position: absolute;
+  width: 5px; height: 5px;
+  background: white;
+  border-radius: 50%;
+  animation: explode 1s ease-out forwards;
+}
+
+@keyframes explode {
+  from { transform: scale(0); opacity: 1; }
+  to { transform: scale(3); opacity: 0; }
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  h1 { font-size: 1.8em; }
+  p { font-size: 1em; }
+  button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    font-size: 1.2em;
+  }
+  #cat-cake { font-size: 1.5em; }
+}
+#fireworks {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 9999; /* make sure fireworks appear above everything */
+}@media (max-width: 600px) {
+  h1 { font-size: 1.8em; }
+  p { font-size: 1em; }
+  button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    font-size: 1.2em;
+  }
+  #cat-cake { font-size: 1.5em; }
+}
+

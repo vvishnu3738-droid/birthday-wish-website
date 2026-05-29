@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Music Play Screen -->
+  <div id="music-screen">
+    <h1>💖 Welcome My Best Friend! 💖</h1>
+    <button id="play-btn">▶️ Play Music</button>
+  </div>
+
+  <!-- Background music -->
+  <audio id="bg-music" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Floating hearts -->
+  <div class="hearts"></div>
+
+  <!-- Birthday Wish Page -->
+  <section id="wish-page" class="page">
+    <h1 class="animated-text">🎉 Happy Birthday My Friend!</h1>
+    <p class="animated-text">You make my world brighter every day 🌹</p>
+    <button id="surprise-btn">🎁 Click for Surprise</button>
+  </section>
+
+  <!-- Surprise Gift Page -->
+  <section id="surprise-page" class="page">
+    <div id="cat-cake">
+      <p>🐱 → 🎂</p>
+      <p id="candle">🕯️ Candle lit ✨</p>
+    </div>
+    <div id="birthday-message" style="display:none;">
+      <h1>💖 My dearest Friend, you are my everything. May this year bring you endless joy, laughter, and dreams fulfilled. Happy Birthday! 💖</h1>
+    </div>
+    <div id="fireworks"></div>
+    <button onclick="showPage('wish-page')">⬅️ Back</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
